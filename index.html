@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greeshma V | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Greeshma V is a Computer Science undergraduate and full-stack developer specializing in Python, Django, React, and PostgreSQL. Explore her about, projects, and contact info.">
+  <meta name="keywords" content="Greeshma V, full stack developer, Python developer, Django developer, React developer, portfolio, GVPCEW">
+  <meta name="author" content="Greeshma V">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/index.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Greeshma V | Full Stack Developer Portfolio">
+  <meta property="og:description" content="Computer Science undergraduate and full-stack developer specializing in Python, Django, React, and PostgreSQL.">
+  <meta property="og:url" content="https://example.com/index.html">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Greeshma V",
+    "url": "https://example.com/index.html",
+    "jobTitle": "Full Stack Developer",
+    "alumniOf": "GVP College of Engineering for Women",
+    "knowsAbout": ["Python", "Django", "React", "PostgreSQL", "REST APIs"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-alt: #16213e;
+      --surface: #1b2745;
+      --text: #e7ecf7;
+      --muted: #a7b0c8;
+      --accent: #6ee7b7;
+      --accent-dark: #0f8f63;
+      --focus-ring: #ffd166;
+      --border: #2a3760;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); }
+    a:hover, a:focus { color: var(--accent-dark); }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--accent);
+      color: #06210f;
+      padding: 0.75rem 1.25rem;
+      z-index: 1000;
+      border-radius: 0 0 var(--radius) 0;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 0; }
+
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    header {
+      background-color: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    header p { margin: 0; font-weight: 700; font-size: 1.25rem; }
+    header a { text-decoration: none; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 0.5rem 0.85rem;
+      border-radius: var(--radius);
+      display: inline-block;
+    }
+    nav a:hover, nav a:focus { background-color: var(--surface); }
+    nav a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+
+    main { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+
+    section {
+      padding: 3rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+
+    h1 { font-size: 2.25rem; margin-top: 0; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.15rem; }
+
+    .lead { color: var(--muted); font-size: 1.1rem; }
+    .muted { color: var(--muted); }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #06210f;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.65rem 1.25rem;
+      border-radius: var(--radius);
+      margin-right: 0.75rem;
+    }
+    .btn:hover, .btn:focus { background-color: var(--accent-dark); color: #fff; }
+    .btn-outline {
+      display: inline-block;
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.65rem 1.25rem;
+      border-radius: var(--radius);
+    }
+    .btn-outline:hover, .btn-outline:focus { background-color: var(--surface); }
+
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0;
+      margin: 1rem 0 0;
+    }
+    .skills-list li {
+      background-color: var(--surface);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.9rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .card-grid .card { margin-top: 0; }
+    .card h3 { margin-top: 0; }
+    .stack { font-size: 0.85rem; color: var(--muted); margin: 0.25rem 0 0.75rem; }
+
+    dl { margin: 0.5rem 0 0; }
+    dt { font-weight: 600; }
+    dd { color: var(--muted); margin-left: 0; margin-bottom: 0.75rem; }
+
+    address { font-style: normal; color: var(--muted); margin: 1rem 0; }
+
+    form { margin-top: 1.5rem; }
+    .form-group { margin-bottom: 1.25rem; }
+    label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+    input, select, textarea {
+      width: 100%;
+      max-width: 480px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: var(--radius);
+      padding: 0.6rem 0.75rem;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+    }
+    .hint { color: var(--muted); font-size: 0.85rem; margin: 0.35rem 0 0; }
+    button[type="submit"] {
+      background-color: var(--accent);
+      color: #06210f;
+      border: none;
+      font-weight: 600;
+      padding: 0.7rem 1.5rem;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button[type="submit"]:hover, button[type="submit"]:focus { background-color: var(--accent-dark); color: #fff; }
+
+    footer {
+      background-color: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      color: var(--muted);
+    }
+    footer ul {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <p><a href="#home">Greeshma.dev</a></p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HOME -->
+    <section id="home" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Greeshma V</h1>
+      <p class="lead">Full Stack Developer &mdash; Python · Django REST Framework · React · PostgreSQL</p>
+      <p class="muted">
+        Computer Science undergraduate building practical, real-world web applications
+        and sharpening my problem-solving skills through DSA practice.
+      </p>
+      <p>
+        <a class="btn" href="#projects">View My Work</a>
+        <a class="btn-outline" href="#contact">Get In Touch</a>
+      </p>
+
+      <h2>Core Skills</h2>
+      <ul class="skills-list" role="list">
+        <li>Python</li>
+        <li>Django REST Framework</li>
+        <li>React + Vite</li>
+        <li>PostgreSQL</li>
+        <li>Bootstrap</li>
+        <li>Flask</li>
+        <li>Git &amp; GitHub</li>
+        <li>DSA (Python)</li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+      <h1 id="about-heading">About Me</h1>
+      <p>
+        I'm a Computer Science undergraduate at GVP College of Engineering for Women
+        (GVPCEW), Visakhapatnam, graduating in 2027. I have a backend-leaning full-stack
+        profile, currently completing a Python Full Stack internship and previously
+        exploring cloud technologies through a Google Cloud Vertex AI Labs program.
+      </p>
+      <p>
+        My core stack is Python, Django REST Framework, PostgreSQL, and React, and I keep
+        my problem-solving skills sharp through consistent DSA practice on LeetCode.
+      </p>
+      <p class="muted">
+        Outside of code, I'm an ARMY (BTS fan), and I enjoy creative hobbies like decorating
+        with repurposed materials, book painting, and freestyle dancing.
+      </p>
+
+      <div class="card-grid">
+        <section class="card" aria-labelledby="education-heading">
+          <h3 id="education-heading">Education</h3>
+          <dl>
+            <dt>B.Tech, Computer Science</dt>
+            <dd>GVP College of Engineering for Women &middot; Batch of 2027</dd>
+          </dl>
+        </section>
+
+        <section class="card" aria-labelledby="experience-heading">
+          <h3 id="experience-heading">Experience</h3>
+          <ul class="muted">
+            <li>Python Full Stack Internship (Ongoing)</li>
+            <li>AI Internship &mdash; Skilldzire (1 month)</li>
+            <li>Google Cloud Vertex AI Labs Program</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <h1 id="projects-heading">Projects</h1>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>HappyKart</h3>
+          <p class="stack">Django REST Framework &middot; PostgreSQL &middot; React &middot; Vite</p>
+          <p class="muted">
+            Full-stack e-commerce platform with secure session handling and dynamic
+            product image delivery.
+          </p>
+          <a href="https://github.com/VGreeshma" aria-label="View HappyKart source code on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>ChainLedger</h3>
+          <p class="stack">Flask &middot; PostgreSQL &middot; SHA-256</p>
+          <p class="muted">
+            A blockchain-based student record management system securing academic
+            records with SHA-256 hashing.
+          </p>
+          <a href="https://github.com/VGreeshma" aria-label="View ChainLedger source code on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Traffic Flow Prediction System</h3>
+          <p class="stack">XGBoost &middot; Streamlit &middot; Python</p>
+          <p class="muted">
+            Predicts traffic volume using the Metro Interstate Traffic Volume dataset,
+            deployed via Streamlit.
+          </p>
+          <a href="https://github.com/VGreeshma" aria-label="View Traffic Flow Prediction System source code on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Student Records CRUD App</h3>
+          <p class="stack">Django &middot; Bootstrap 5 &middot; ORM</p>
+          <p class="muted">
+            CRUD web app for student records using Django class-based views and
+            template inheritance.
+          </p>
+          <a href="https://github.com/VGreeshma" aria-label="View Student Records CRUD App source code on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Portfolio Website</h3>
+          <p class="stack">Django &middot; Bootstrap</p>
+          <p class="muted">
+            Personal portfolio site with custom static file configuration and clean
+            URL routing.
+          </p>
+          <a href="https://github.com/VGreeshma" aria-label="View Portfolio Website source code on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Personal REST API</h3>
+          <p class="stack">Django REST Framework &middot; PostgreSQL</p>
+          <p class="muted">
+            CRUD REST API covering serializers, migrations, and authentication.
+          </p>
+          <a href="https://github.com/VGreeshma" aria-label="View Personal REST API source code on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Get In Touch</h1>
+      <p class="muted">
+        Have a project, internship, or opportunity in mind? Fill out the form and
+        I'll get back to you as soon as possible.
+      </p>
+
+      <address>
+        <p><span class="visually-hidden">Email: </span><a href="mailto:greeshma@example.com">greeshma@example.com</a></p>
+        <p><span class="visually-hidden">Location: </span>Visakhapatnam, Andhra Pradesh, India</p>
+      </address>
+
+      <form action="#" method="post" aria-describedby="formInstructions">
+        <p id="formInstructions" class="hint">
+          All fields marked with an asterisk (*) are required. Use the Tab key to move
+          between fields.
+        </p>
+
+        <div class="form-group">
+          <label for="name">Full name <span aria-hidden="true">*</span><span class="visually-hidden">(required)</span></label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-required="true">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address <span aria-hidden="true">*</span><span class="visually-hidden">(required)</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="emailHint">
+          <p id="emailHint" class="hint">We'll never share your email with anyone else.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="general">General inquiry</option>
+            <option value="internship">Internship / job opportunity</option>
+            <option value="collaboration">Project collaboration</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span aria-hidden="true">*</span><span class="visually-hidden">(required)</span></label>
+          <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+        </div>
+
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 Greeshma V. All rights reserved.</p>
+    <nav aria-label="Social media links">
+      <ul>
+        <li><a href="https://github.com/VGreeshma" aria-label="Visit Greeshma's GitHub profile (opens in new tab)" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="#" aria-label="Visit Greeshma's LinkedIn profile (opens in new tab)" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
